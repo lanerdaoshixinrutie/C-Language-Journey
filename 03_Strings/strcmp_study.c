@@ -27,12 +27,12 @@ int mystrcmp(char const *a,char const *b) {
 }
 int mystrcmp1(char const *c,char const *b) {
 	int result=0;
-	int idx=0;
 	while (*c==*b && *c!='/0') {
 	c++;
 	b++;
 	}
-	result = *c-*b;
+	
+	result = *c-*b;//a character will calculate through ASCII.
 	return result;
 }
 

@@ -33,9 +33,9 @@ char* mycpy(char *src,char const *dst,int len) {
 char* mycpy1(char *src,char const *dst) {
 	char *channel=src;
 	while(*dst) {//when *dst = '0',it can't pass this cycle,like if (0).
-		*src=*dst;
-		src++;//this pointer has finished ,we should lead in a new pointer to make this pointer point src[0].
-		dst++;
+		*src++=*dst++;
+//		src++;//this pointer has finished ,we should lead in a new pointer to make this pointer point src[0].
+//		dst++;
 	}
 //	*src=*dst;
 	*src='/0';
