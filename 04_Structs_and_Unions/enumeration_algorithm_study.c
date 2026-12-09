@@ -45,13 +45,13 @@ int main(int argc,char const argv[])//Warning : you just define one main functio
 	printf("The color you like is: %s",colorNAME);
 	
 //Area: void function and enumeration.
-	enum COLOR t = RED;
-	scanf("%d",&t);//input characters includes RED,YELLOW,GREEN.
+	enum COLOR t = RED;//the bottom layer of enum is int.
+	scanf("%d",&t);//input integer.
 	f(t);
-		
+	//note: it can calculate.	
 	
 	return 0;
 }
 void f(enum COLOR c) {
-	printf("%d",c);
+	printf("%d",c);//print integer.
 }
