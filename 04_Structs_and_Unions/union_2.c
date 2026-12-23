@@ -3,7 +3,7 @@
 
 typedef union {
 	int c;
-	char ch[sizeof(int)];
+	char ch[sizeof(int)];//4 bytes.
 }CHI;//point same physical memory address.
 
 int main()
