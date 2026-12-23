@@ -1,4 +1,4 @@
-#ifndef _ARRAY_H_//include guards.
+#ifndef _ARRAY_H_//include guards.//if not define.
 #define _ARRAY_H_//include guards.
 
 typedef struct {
