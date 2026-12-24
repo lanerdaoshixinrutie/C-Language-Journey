@@ -26,11 +26,22 @@ int array_size (const ARRAY *a) {
 int* array_at(ARRAY *a,int index) {
 	return &(a->array[index]);
 }
+
 int array_get(const ARRAY *a,int index) {
 	return a->array[index];
 }
+
 void array_set (ARRAY *a,int index,int value) {
 	a->array[index] = value;
+}
+void array_inflate(ARRAY *a,int more_size) {
+	int *b=(int*)malloc(sizeof(int)*(a->size+more_size));
+	for (int i=0;i<a->size;i++) {
+		b[i]=a->array[i];//equal *(a->array+i)
+	}
+	free(a->array);
+	a->array=b;
+	a->size+=more_size;
 }
 int main()
 {
